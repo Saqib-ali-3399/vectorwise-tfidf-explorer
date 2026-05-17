@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+outputs/
+.ipynb_checkpoints/
+.DS_Store
+.vscode/
+.python-version
+.env
+
+# Optional: build/dist
+dist/
+build/
+*.egg-info/
